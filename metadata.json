@@ -1,0 +1,5 @@
+{
+  "name": "NYX Terminal",
+  "description": "An AI-powered cybersecurity application that simulates hacking operations, security checks, and reverse engineering processes. It includes tools for coding, web analysis, and more, all within a retro matrix-style desktop UI.",
+  "requestFramePermissions": []
+}

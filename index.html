@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI CyberOps Terminal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        /* Default Theme: Matrix */
+        --font-family: 'monospace', 'ui-monospace';
+        --background-color: #000000;
+        --primary-text-color: #34d399; /* Tailwind green-400 */
+        --glow-color: #34d399;
+        --glow-color-faded: rgba(52, 211, 153, 0.3);
+        --window-bg-color: rgba(16, 24, 16, 0.85);
+        --border-color: rgba(16, 74, 52, 0.7);
+        --title-bar-bg: rgba(0, 0, 0, 0.3);
+        --input-bg-color: #022c22;
+        --button-bg-color: rgba(16, 185, 129, 0.3);
+        --button-hover-bg-color: rgba(16, 185, 129, 0.5);
+        --accent-color-1: #2dd4bf; /* Tailwind cyan-400 */
+        --accent-color-2: #facc15; /* Tailwind yellow-400 */
+        --accent-color-3: #a3a3a3; /* Tailwind gray-400 */
+        --accent-color-4: #6ee7b7; /* Tailwind lime-400 */
+      }
+      .theme-cyberpunk {
+        --font-family: 'VT323', 'monospace';
+        --background-color: #0d0221;
+        --primary-text-color: #f0f; /* Fuchsia */
+        --glow-color: #f0f;
+        --glow-color-faded: rgba(255, 0, 255, 0.3);
+        --window-bg-color: rgba(25, 10, 50, 0.85);
+        --border-color: rgba(100, 50, 200, 0.7);
+        --title-bar-bg: rgba(0, 0, 0, 0.3);
+        --input-bg-color: #240b36;
+        --button-bg-color: rgba(138, 43, 226, 0.4);
+        --button-hover-bg-color: rgba(138, 43, 226, 0.6);
+        --accent-color-1: #00f1ff; /* Cyan */
+        --accent-color-2: #faed27; /* Yellow */
+        --accent-color-3: #d8d8d8; /* Light Gray */
+        --accent-color-4: #39ff14; /* Neon Green */
+        --wireframe-color: #9400D3; /* DarkViolet for background animation */
+      }
+      body {
+        overscroll-behavior: none;
+        background-color: var(--background-color);
+        font-family: var(--font-family);
+      }
+      .glow {
+        text-shadow: 0 0 5px var(--glow-color), 0 0 10px var(--glow-color);
+      }
+      
+      /* Interactive Element Glow Effect */
+      button, input, select, textarea {
+        transition: box-shadow 0.2s ease-in-out, text-shadow 0.2s ease-in-out;
+      }
+      button:hover, button:focus-visible,
+      input:focus, select:focus, textarea:focus {
+        outline: none;
+        box-shadow: 0 0 8px -1px var(--glow-color);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.19.0",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
